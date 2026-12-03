@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "latestVersionCode": 60002,
+  "latestVersionName": "6.0.2",
+  "minVersionCode": 60000,
+  "mandatory": false,
+  "apkUrl": "https://github.com/Gaspazinh/Conversor/releases/download/v6.0.2/BetMC-6.0.2.apk",
+  "apkSize": 9959551,
+  "sha256": "7fe501a17880391fc9fe9aeb3944f2a8b541ba0cb541d307e1de8b430e3134be",
+  "notes": [
+    "Nova etapa “Personalizar pacote”: escolha o nome do arquivo e o nome do pacote no Minecraft antes de converter.",
+    "Tela inicial mais simples, com editor de recorte no estilo de editor de vídeo.",
+    "Prévia reproduz o vídeo original e mostra um carregamento simples sobre o vídeo.",
+    "Novo tema “Preto e branco” em Configurações → Aparência."
+  ],
+  "publishedAt": "2026-12-03"
+}
